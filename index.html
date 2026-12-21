@@ -67,14 +67,16 @@
     header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line)}
     .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
     .logo img{height:69px;width:auto;border-radius:6px}
-    nav a{margin:0 14px;font-weight:600;color:#0e1824;opacity:.85}
+    nav{display:flex;align-items:center;gap:12px;flex-wrap:nowrap}
+    nav a{margin:0;white-space:nowrap;font-weight:600;color:#0e1824;opacity:.85}
+    nav a.cta{color:#fff}
     nav a:hover{opacity:1;color:var(--brand-2)}
     .cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#ffffff;padding:12px 18px;border-radius:999px;font-weight:800;box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.04)}
     .ghost{border:1px solid var(--line);padding:12px 18px;border-radius:999px;background:#fff;color:#0e1824}
     .mobile-toggle{display:none;background:none;border:none;color:#0e1824;font-size:26px}
 
     /* Menu & hero — version mobile */
-    @media (max-width:900px){
+    @media (max-width:1120px){
       nav{display:none}
       .mobile-toggle{display:block}
       .logo img{height:56px}
@@ -175,6 +177,8 @@
 
 <a href="plomberie-sanitaire.html">Plomberie</a>
 
+<a href="particuliers.html">Particuliers</a>
+
 <a href="zones-intervention.html">Zones d’intervention</a>
 
 <a href="#contact">Contact</a>
@@ -196,6 +200,8 @@
 <a href="entreprise-desenfumage-paris.html">Désenfumage</a>
 
 <a href="plomberie-sanitaire.html">Plomberie</a>
+
+<a href="particuliers.html">Particuliers</a>
 
 <a href="zones-intervention.html">Zones d’intervention</a>
 
@@ -231,6 +237,7 @@ Réalisation d’installations techniques CVC, plomberie et désenfumage en Île
         <div class="actions">
           <a class="cta" href="#devis">Demander un devis</a>
           <a class="ghost" href="#refs">Voir nos références</a>
+          <a class="ghost" href="particuliers.html">Habitat individuel</a>
         </div>
       </div>
     </section>
