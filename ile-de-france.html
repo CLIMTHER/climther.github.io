@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <title>Travaux CVC & Plomberie en Île-de-France — CLIMTHER</title>
   <link rel="canonical" href="https://www.climther.fr/ile-de-france.html">
-  <meta name="description" content="CLIMTHER réalise des travaux CVC & Plomberie sur l’ensemble de l’Île-de-France : marchés privés et publics, tertiaire, logements, ERP, avec exécution rigoureuse et conformité réglementaire." />
+  <meta name="description" content="CLIMTHER réalise des travaux CVC et plomberie en Île-de-France : marchés privés et publics, bâtiments tertiaires, logements collectifs, ERP et habitat individuel." />
   <meta property="og:title" content="Travaux CVC & Plomberie en Île-de-France — CLIMTHER">
-  <meta property="og:description" content="Entreprise CVC & Plomberie intervenant sur toute l’Île-de-France pour les marchés privés et publics : installations, mises en service, DOE et GPA.">
+  <meta property="og:description" content="Entreprise CVC et plomberie en Île-de-France : marchés privés et publics, tertiaire, logements collectifs et habitat individuel.">
   <meta property="og:url" content="https://www.climther.fr/ile-de-france.html">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://www.climther.fr/assets/logo-climther.png">
@@ -27,13 +27,16 @@
     header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line)}
     .nav{display:flex;align-items:center;justify-content:space-between;height:76px}
     .logo img{height:60px;width:auto;border-radius:6px}
-    nav a{margin:0 14px;font-weight:600;color:#0e1824;opacity:.85}
+    nav{display:flex;align-items:center;gap:12px;flex-wrap:nowrap}
+    nav a{margin:0;white-space:nowrap;font-weight:600;color:#0e1824;opacity:.85}
+    nav a.cta{color:#fff}
     nav a:hover{opacity:1;color:var(--brand-2)}
     .cta{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#ffffff;padding:10px 16px;border-radius:999px;font-weight:800;box-shadow:var(--shadow);border:1px solid rgba(0,0,0,.04)}
+    .ghost{border:1px solid var(--line);padding:10px 16px;border-radius:999px;background:#fff;color:var(--text);font-weight:600}
     .mobile-toggle{display:none;background:none;border:none;color:#0e1824;font-size:26px}
     .mobile-menu{display:none}
 
-    @media (max-width:900px){
+    @media (max-width:1120px){
       nav{display:none}
       .mobile-toggle{display:block}
       .logo img{height:52px}
@@ -79,37 +82,78 @@
 <body>
   <header>
     <div class="container nav">
-      <a class="logo" href="index.html" aria-label="Accueil CLIMTHER">
-        <img src="assets/logo-climther.png" alt="Logo CLIMTHER">
+      <a class="logo" href="./" aria-label="Accueil CLIMTHER">
+        <img src="assets/logo-climther.png" alt="Logo CLIMTHER" />
       </a>
       <nav aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="paris.html">Paris</a>
-        <a href="ile-de-france.html">Île-de-France</a>
-        <a href="zones-intervention.html">Zones d’intervention</a>
-        <a class="cta" href="tel:+33980313795">Appeler</a>
-      </nav>
+
+<a href="paris.html">Paris</a>
+
+<a href="ile-de-france.html" aria-current="page">Île-de-France</a>
+
+<a href="entreprise-cvc-paris.html">CVC</a>
+
+<a href="entreprise-desenfumage-paris.html">Désenfumage</a>
+
+<a href="plomberie-sanitaire.html">Plomberie</a>
+
+<a href="zones-intervention.html">Zones d’intervention</a>
+
+<a href="#contact">Contact</a>
+
+<a href="./#mentions">Mentions</a>
+
+<a href="particuliers.html">Particuliers</a>
+
+<a class="cta" href="tel:+33980313795">Appeler</a>
+
+</nav>
       <button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">☰</button>
     </div>
     <div class="container mobile-menu" id="mobileMenu" role="menu" aria-label="Menu mobile">
-      <a href="index.html">Accueil</a>
       <a href="paris.html">Paris</a>
-      <a href="ile-de-france.html">Île-de-France</a>
-      <a href="zones-intervention.html">Zones d’intervention</a>
-      <a href="#contact">Demander un devis</a>
-      <a href="tel:+33980313795">📞 09 80 31 37 95</a>
+
+<a href="ile-de-france.html" aria-current="page">Île-de-France</a>
+
+<a href="entreprise-cvc-paris.html">CVC</a>
+
+<a href="entreprise-desenfumage-paris.html">Désenfumage</a>
+
+<a href="plomberie-sanitaire.html">Plomberie</a>
+
+<a href="zones-intervention.html">Zones d’intervention</a>
+
+<a href="#contact">Contact</a>
+
+<a href="./#mentions">Mentions</a>
+
+<a href="particuliers.html">Particuliers</a>
+
+<a href="#contact">Demander un devis</a>
+
+<a href="tel:+33980313795">📞 09 80 31 37 95</a>
     </div>
   </header>
 
-  <main>
+  <main id="top">
     <section class="hero">
       <div class="container">
         <p class="badge">Travaux CVC & Plomberie en Île-de-France</p>
         <h1>Installations CVC & Plomberie en Île-de-France</h1>
-        <p>CLIMTHER réalise des travaux de chauffage, ventilation, climatisation et plomberie sur l’ensemble de l’Île-de-France pour les marchés privés et publics : logements collectifs, bureaux, équipements publics, ERP et projets tertiaires.</p>
+        <p>CLIMTHER réalise des travaux de chauffage, ventilation, climatisation et plomberie sur l’ensemble de l’Île-de-France pour les marchés privés et publics : logements collectifs, bureaux, équipements publics, ERP, projets tertiaires et habitat individuel.</p>
         <div class="actions">
           <a class="cta" href="#contact">Parler de votre projet en Île-de-France</a>
           <a class="ghost" href="zones-intervention.html">Consulter les villes desservies</a>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding:20px 0;border-bottom:1px solid var(--line);background:#fff">
+      <div class="container" style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;text-align:center">
+        <img src="assets/logo-adc-fluides.png" alt="Logo officiel ADC Fluides – QUALICLIMAFROID" width="80" style="width:80px;height:auto;max-width:100%;" decoding="async">
+        <div style="font-size:14px;line-height:1.55;color:var(--brand)">
+          <strong>CLIMTHER · Attestation de capacité A1 (F-Gas III)</strong><br>
+          <span style="color:var(--muted)">N° CF01667 · Délivrée le <time datetime="2026-12-17">17/12/2026</time> par QUALICLIMAFROID</span>
         </div>
       </div>
     </section>
@@ -157,13 +201,25 @@
       </div>
     </section>
 
+    <section id="habitat-individuel" style="padding:26px 0 42px">
+      <div class="container">
+        <article class="card">
+          <h2 style="margin:0 0 10px;font-size:clamp(22px,3vw,30px)">Habitat individuel en Île-de-France</h2>
+          <p class="subtitle">Installations de chauffage, climatisation, ventilation et plomberie dans les maisons et appartements, en construction neuve et en rénovation.</p>
+          <div class="actions" style="justify-content:flex-start;margin-top:16px">
+            <a class="ghost" href="particuliers.html">Découvrir l'espace Particuliers</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
     <section id="contact">
       <div class="container contact">
         <div class="panel">
           <h2>Contact Île-de-France</h2>
           <p>CLIMTHER<br>38 Rue des Mathurins – 75008 Paris</p>
           <p>📞 <a href="tel:+33980313795">09 80 31 37 95</a><br>✉️ <a href="mailto:contact@climther.fr">contact@climther.fr</a></p>
-          <p>Interventions en Île-de-France sur étude : Paris (75), petite et grande couronne, selon la nature et la taille du projet.</p>
+          <p>Interventions en Île-de-France sur étude : Paris (75), petite et grande couronne, selon la nature et les caractéristiques du projet.</p>
           <a class="cta" href="zones-intervention.html" style="margin-top:12px;display:inline-flex;">Voir les zones couvertes</a>
         </div>
         <div class="panel">
